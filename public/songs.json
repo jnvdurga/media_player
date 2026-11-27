@@ -1,0 +1,20 @@
+[
+  {"id":"song-1","title":"Neon Horizons","artist":"The Midnight Echo","genre":"Synthwave","duration":224},
+  {"id":"song-2","title":"Velvet Sky","artist":"Luna Miles","genre":"R&B","duration":198},
+  {"id":"song-3","title":"Paper Satellites","artist":"Harbor Lights","genre":"Indie","duration":251},
+  {"id":"song-4","title":"Golden Hour","artist":"Sienna Ray","genre":"Pop","duration":203},
+  {"id":"song-5","title":"Midnight City Lights","artist":"Nova Avenue","genre":"Electronic","duration":268},
+  {"id":"song-6","title":"Slow Motion","artist":"Theo Rivers","genre":"Soul","duration":232},
+  {"id":"song-7","title":"After the Rain","artist":"Maya June","genre":"Acoustic","duration":187},
+  {"id":"song-8","title":"Electric Tide","artist":"Daybreak Club","genre":"Synthwave","duration":215},
+  {"id":"song-9","title":"Wildflower","artist":"Ivy Stone","genre":"Indie","duration":243},
+  {"id":"song-10","title":"Crimson Roads","artist":"Atlas & The Sky","genre":"Rock","duration":279},
+  {"id":"song-11","title":"Coffee & Conversations","artist":"Eli Wilson","genre":"Jazz","duration":306},
+  {"id":"song-12","title":"Without a Map","artist":"Summer Lane","genre":"Pop","duration":194},
+  {"id":"song-13","title":"Blue Room","artist":"The Night Owls","genre":"Jazz","duration":288},
+  {"id":"song-14","title":"Runaways","artist":"Juno Park","genre":"Alternative","duration":221},
+  {"id":"song-15","title":"Starlight Avenue","artist":"Aria Bloom","genre":"Electronic","duration":256},
+  {"id":"song-16","title":"Tidal Wave","artist":"Coastal Kids","genre":"Rock","duration":235},
+  {"id":"song-17","title":"Quiet Moments","artist":"Noah Vale","genre":"Acoustic","duration":209},
+  {"id":"song-18","title":"Cherry on Top","artist":"Mia & The Stars","genre":"R&B","duration":214}
+]
